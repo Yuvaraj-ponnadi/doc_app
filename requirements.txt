@@ -1,0 +1,14 @@
+Django==4.2.7
+Pillow
+django-crispy-forms==2.1
+crispy-bootstrap5==0.7
+python-decouple==3.8
+django-widget-tweaks==1.5.1
+django-cors-headers==4.3.1
+django-extensions==4.1
+django-debug-toolbar==4.2.0
+celery==5.3.1
+redis==4.5.1
+psycopg2-binary==2.9.11
+gunicorn==21.2.0
+whitenoise==6.12.0
